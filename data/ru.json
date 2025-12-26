@@ -1,0 +1,160 @@
+{
+  "title": "ArthurBauwt - Профессиональные услуги покраски в Нидерландах",
+  "nav.home": "Главная",
+  "nav.projects": "Проекты",
+  "nav.services": "Услуги",
+  "nav.contact": "Контакты",
+  "cta": "Связаться с нами",
+  "projects.title": "Наши работы",
+  "services.title": "Наши услуги и цены",
+  "services.interior": "Внутренние малярные работы",
+  "services.interior.desc": "Профессиональная покраска стен и потолков в помещении",
+  "services.exterior": "Внешние малярные работы",
+  "services.exterior.desc": "Долговечные внешние работы для фасадов и рам",
+  "services.wallpaper": "Удаление обоев",
+  "services.wallpaper.desc": "Профессиональное удаление старых обоев",
+  "services.wallprep": "Подготовка стен",
+  "services.wallprep.desc": "Выравнивание и подготовка стен к покраске",
+  "services.wood": "Покраска деревянных изделий",
+  "services.wood.desc": "Обработка дверей, рам и других деревянных элементов",
+  "services.ceiling": "Покраска потолков",
+  "services.ceiling.desc": "Профессиональная покраска потолков с идеальным покрытием",
+  "footer.company": "Информация о компании",
+  "footer.contact": "Контактная информация",
+  "form.name": "Имя",
+  "form.email": "Электронная почта",
+  "form.phone": "Телефон",
+  "form.message": "Сообщение",
+  "form.submit": "Отправить",
+  "modal.contact.title": "Контактная форма",
+  "modal.project.services": "Использованные услуги",
+  "modal.project.duration": "Длительность",
+  "duration.days": "дней",
+  "duration.day": "день",
+  "calculator.title": "Ваш Выбор",
+  "calculator.empty": "Услуги не выбраны",
+  "calculator.total": "Ориентировочная цена:",
+  "calculator.note": "* Цены являются ориентировочными и могут меняться",
+  "calculator.cta": "Запросить Предложение",
+
+  "services.category.painting": "Малярные работы",
+  "services.category.interior": "Внутренние работы",
+  "services.category.drywall": "Монтаж гипсокартона",
+  "services.category.ceilings": "Потолки",
+  "services.category.baseboards": "Плинтусы",
+  "services.category.laminate": "Ламинат",
+  "services.category.parquet": "Паркет",
+
+  "services.subcategory.prewall": "Предварительная стена",
+  "services.subcategory.partition": "Перегородка",
+  "services.subcategory.fullwall": "Полный монтаж стены",
+  "services.subcategory.floor_baseboards": "Напольные плинтусы",
+  "services.subcategory.ceiling_baseboards": "Потолочные плинтусы",
+
+  "services.wallpaper_install": "Поклейка обоев",
+  "services.wallpaper_install.desc": "Стандартные обои с материалом",
+
+  "services.spray_painting": "Покраска распылением",
+  "services.spray_painting.desc": "Распыление с краской",
+
+  "services.ceiling_paint": "Покраска потолков",
+  "services.ceiling_paint.desc": "Потолок с краской",
+
+  "services.stairs_paint": "Покраска лестницы",
+  "services.stairs_paint.desc": "Полная лестница с краской",
+
+  "services.latex_walls": "Латексная краска для стен",
+  "services.latex_walls.desc": "Латексные стены с краской",
+
+  "services.plaster_work": "Штукатурные работы",
+  "services.plaster_work.desc": "Штукатурка с материалом",
+
+  "services.drywall_spackling": "Шпаклевка гипсокартона",
+  "services.drywall_spackling.desc": "Базовая шпаклевка с материалом",
+
+  "services.drywall_paint": "Покраска гипсокартона",
+  "services.drywall_paint.desc": "Гипсокартон с краской",
+
+  "services.wallpaper_drywall": "Обои на гипсокартон",
+  "services.wallpaper_drywall.desc": "Поклейка обоев на гипсокартон с материалом",
+
+  "services.wallpaper_remove": "Удаление обоев",
+  "services.wallpaper_remove.desc": "Демонтаж обоев",
+
+  "services.wall_prep": "Подготовка стен",
+  "services.wall_prep.desc": "Очистка и грунтовка",
+
+  "services.wood_paint": "Покраска дерева",
+  "services.wood_paint.desc": "Деревянные изделия с краской",
+
+  "services.drywall_standard": "Стандартный гипсокартон",
+  "services.drywall_water": "Влагостойкий",
+  "services.drywall_fire": "Огнестойкий",
+  "services.drywall_acoustic": "Акустический",
+  "services.drywall_impact": "Ударопрочный",
+
+  "services.partition_standard": "Стандартная перегородка",
+  "services.partition_water": "Влагостойкая",
+  "services.partition_fire": "Огнестойкая",
+  "services.partition_acoustic": "Акустическая",
+
+  "services.wall_attic": "Стена чердака без изоляции",
+  "services.wall_insulation": "Стена с изоляцией",
+
+  "services.ceiling_drywall": "Гипсокартонный потолок",
+  "services.suspended_ceiling": "Подвесной потолок",
+
+  "services.baseboard_install": "Установка новых плинтусов",
+  "services.baseboard_replace": "Полная замена",
+  "services.baseboard_uneven": "На неровном полу",
+
+  "services.crown_simple": "Простые карнизы",
+  "services.crown_ornament": "Орнаментальные карнизы",
+  "services.crown_poly": "Полиуретан",
+  "services.crown_high": "До 3 метров высоты",
+
+  "services.laminate_basic": "Базовая укладка",
+  "services.laminate_underlay": "С подложкой",
+  "services.laminate_full": "С подложкой и прокладкой",
+  "services.laminate_baseboards": "С плинтусами",
+  "services.laminate_mdf": "С высокими MDF плинтусами",
+  "services.laminate_complex": "Сложная укладка",
+  "services.laminate_herringbone": "Елочка",
+
+  "services.parquet_floating": "Плавающая укладка",
+  "services.parquet_glue": "Клеевая укладка",
+  "services.parquet_solid": "Массивная доска",
+  "services.parquet_herringbone": "Паркет елочкой",
+  "services.parquet_french": "Французская елка",
+  "calculator.areaLabel": "Площадь:",
+
+  "modals.noServices.title": "Услуги не выбраны",
+  "modals.noServices.text": "Пожалуйста, выберите услуги, которые вас интересуют, прежде чем запросить предложение.",
+  "modals.noServices.button": "Понятно",
+
+  "modals.priceDisclaimer.title": "💰 Информация о ценах",
+  "modals.priceDisclaimer.text": "Обратите внимание: Все цены являются предварительными и могут изменяться в зависимости от конкретных требований вашего проекта. Окончательная смета будет предоставлена после осмотра.",
+  "modals.priceDisclaimer.confirm": "Понятно, продолжить",
+  "modals.priceDisclaimer.cancel": "Отменить",
+
+  "contact.messageTemplate": "Меня интересуют: {services}",
+
+  "projects.before": "До",
+  "projects.after": "После",
+
+  "hero.title": "Профессиональные малярные услуги в Нидерландах",
+  "hero.desc": "Высококачественные малярные работы для интерьера и экстерьера. Мы обеспечиваем отличное качество для домов и бизнеса.",
+  "hero.features.fast": "Качество и скорость",
+  "hero.features.experience": "Более 10 лет опыта",
+  "hero.features.clients": "Много довольных клиентов",
+  "hero.features.price": "Честные и прозрачные цены",
+  "hero.features.quality": "Высочайшее качество гарантировано",
+  "hero.features.projects": "50+ завершённых проектов",
+  "hero.form.title": "🎨 Запросить бесплатное предложение",
+
+  "form.sending": "Отправка...",
+  "form.error": "Что-то пошло не так. Попробуйте позже. ❌",
+  "form.success.title": "Спасибо!",
+  "form.success.text": "Ваше сообщение успешно отправлено. Мы свяжемся с вами как можно скорее.",
+  "form.success.button": "Закрыть"
+}

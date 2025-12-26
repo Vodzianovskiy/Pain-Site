@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-key="title">ArthurBauwt - Professionele Schilderdiensten</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/modals.css" />
+    <link rel="stylesheet" href="css/success-modal.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/calculator.css" />
+  </head>
+  <body>
+    <header class="header sticky">
+      <div class="logo">
+        <img
+          src="img/logo.png"
+          alt="ArthurBauwt"
+          onerror="this.style.display='none';this.parentElement.innerHTML='<h2>ArthurBauwt</h2>'"
+        />
+      </div>
+      <nav class="nav">
+        <a href="#home" data-key="nav.home">Home</a>
+        <a href="#projects" data-key="nav.projects">Projecten</a>
+        <a href="#services" data-key="nav.services">Diensten</a>
+        <a href="#contact" data-key="nav.contact">Contact</a>
+      </nav>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="nl">NL</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ua">UA</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <button class="cta-btn" data-key="cta">Contact Opnemen</button>
+      <button class="hamburger" aria-label="Menu">☰</button>
+    </header>
+
+    <div id="mobileMenu" class="mobile-menu hidden">
+      <button class="close-menu">✕</button>
+      <div class="mobile-lang">
+        <button data-lang="nl">NL Nederlands</button>
+        <button data-lang="en">EN English</button>
+        <button data-lang="ua">UA Українська</button>
+        <button data-lang="ru">RU Русский</button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="#home" data-key="nav.home">Home</a>
+        <a href="#projects" data-key="nav.projects">Projecten</a>
+        <a href="#services" data-key="nav.services">Diensten</a>
+        <a href="#contact" data-key="nav.contact">Contact</a>
+      </nav>
+      <button class="mobile-cta" data-key="cta">Contact Opnemen</button>
+    </div>
+
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-container">
+        <h1 data-key="hero.title">
+          Professionele Schilderdiensten in Nederland
+        </h1>
+
+        <div class="hero-content">
+          <!-- 📄 Левая часть -->
+          <div class="hero-desc">
+            <p data-key="hero.desc">
+              Betrouwbare en hoogwaardige schilderwerken voor interieur en
+              exterieur. Met jarenlange ervaring leveren wij uitstekende
+              kwaliteit voor woningen en bedrijven in heel Nederland.
+            </p>
+
+            <div class="hero-features">
+              <div class="feature-item">
+                <span class="feature-icon">⚡</span>
+                <span data-key="hero.features.fast">Kwaliteit en snelheid</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">🏆</span>
+                <span data-key="hero.features.experience"
+                  >Meer dan 10 jaar ervaring</span
+                >
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">😊</span>
+                <span data-key="hero.features.clients"
+                  >Veel tevreden klanten</span
+                >
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">💰</span>
+                <span data-key="hero.features.price"
+                  >Eerlijke en transparante prijzen</span
+                >
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✅</span>
+                <span data-key="hero.features.quality"
+                  >Hoogste kwaliteit gegarandeerd</span
+                >
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">📊</span>
+                <span data-key="hero.features.projects"
+                  >50+ voltooide projecten</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 📋 Твоя оригинальная форма -->
+          <form class="contact-form" id="heroForm">
+            <input
+              type="text"
+              name="name"
+              placeholder="Naam"
+              data-key="form.name"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="E-mail"
+              data-key="form.email"
+              required
+            />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Telefoon"
+              data-key="form.phone"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Bericht"
+              data-key="form.message"
+              rows="4"
+              required
+            ></textarea>
+            <button type="submit" data-key="form.submit">Versturen</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 data-key="projects.title">Ons Werk</h2>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <section id="services" class="services">
+      <h2 data-key="services.title">Onze Diensten & Prijzen</h2>
+      <div class="services-container">
+        <div class="services-grid">
+          <!-- КАТЕГОРИЯ 1: МАЛЯРНЫЕ РАБОТЫ -->
+          <div class="service-category">
+            <h3 data-key="services.category.painting">Schilderwerk</h3>
+
+            <div
+              class="service-card"
+              data-service="wallpaper_install"
+              data-price-min="17"
+              data-price-max="26"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-wallpaper-install"
+              />
+              <label for="service-wallpaper-install" class="service-label">
+                <h4 data-key="services.wallpaper_install">Behang plakken</h4>
+                <p class="price">€17-26/m²</p>
+                <p data-key="services.wallpaper_install.desc">
+                  Standaard behang met materiaal
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="spray_painting"
+              data-price-min="10"
+              data-price-max="15"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-spray"
+              />
+              <label for="service-spray" class="service-label">
+                <h4 data-key="services.spray_painting">Spuitwerk</h4>
+                <p class="price">€10-15/m²</p>
+                <p data-key="services.spray_painting.desc">Spuiten met verf</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="ceiling_paint"
+              data-price-min="11"
+              data-price-max="19"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-ceiling-paint"
+              />
+              <label for="service-ceiling-paint" class="service-label">
+                <h4 data-key="services.ceiling_paint">Plafond schilderen</h4>
+                <p class="price">€11-19/m²</p>
+                <p data-key="services.ceiling_paint.desc">Plafond met verf</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="stairs_paint"
+              data-price-min="450"
+              data-price-max="750"
+              data-unit="project"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-stairs"
+              />
+              <label for="service-stairs" class="service-label">
+                <h4 data-key="services.stairs_paint">Trap schilderen</h4>
+                <p class="price">€450-750/project</p>
+                <p data-key="services.stairs_paint.desc">
+                  Volledige trap met verf
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="latex_walls"
+              data-price-min="9"
+              data-price-max="15"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-latex"
+              />
+              <label for="service-latex" class="service-label">
+                <h4 data-key="services.latex_walls">Latex muurverf</h4>
+                <p class="price">€9-15/m²</p>
+                <p data-key="services.latex_walls.desc">
+                  Latex wanden met verf
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="plaster_work"
+              data-price-min="20"
+              data-price-max="30"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-plaster"
+              />
+              <label for="service-plaster" class="service-label">
+                <h4 data-key="services.plaster_work">Stucwerk</h4>
+                <p class="price">€20-30/m²</p>
+                <p data-key="services.plaster_work.desc">
+                  Stucwerk met materiaal
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="drywall_spackling"
+              data-price-min="5"
+              data-price-max="10"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-spackling"
+              />
+              <label for="service-spackling" class="service-label">
+                <h4 data-key="services.drywall_spackling">Gipsplaten spacen</h4>
+                <p class="price">€5-10/m²</p>
+                <p data-key="services.drywall_spackling.desc">
+                  Basis spacen met materiaal
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="drywall_paint"
+              data-price-min="11"
+              data-price-max="16"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-drywall-paint"
+              />
+              <label for="service-drywall-paint" class="service-label">
+                <h4 data-key="services.drywall_paint">Gipsplaat schilderen</h4>
+                <p class="price">€11-16/m²</p>
+                <p data-key="services.drywall_paint.desc">Gipsplaat met verf</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="wallpaper_drywall"
+              data-price-min="25"
+              data-price-max="41"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-wallpaper-drywall"
+              />
+              <label for="service-wallpaper-drywall" class="service-label">
+                <h4 data-key="services.wallpaper_drywall">
+                  Behang op gipsplaat
+                </h4>
+                <p class="price">€25-41/m²</p>
+                <p data-key="services.wallpaper_drywall.desc">
+                  Behang plakken op gipsplaat met materiaal
+                </p>
+              </label>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 2: ВНУТРЕННИЕ РАБОТЫ -->
+          <div class="service-category">
+            <h3 data-key="services.category.interior">Interieur werken</h3>
+
+            <div
+              class="service-card"
+              data-service="wallpaper_remove"
+              data-price-min="2"
+              data-price-max="4"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-remove"
+              />
+              <label for="service-remove" class="service-label">
+                <h4 data-key="services.wallpaper_remove">Behang verwijderen</h4>
+                <p class="price">€2-4/m²</p>
+                <p data-key="services.wallpaper_remove.desc">
+                  Behang verwijdering
+                </p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="wall_prep"
+              data-price-min="5"
+              data-price-max="10"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-wall-prep"
+              />
+              <label for="service-wall-prep" class="service-label">
+                <h4 data-key="services.wall_prep">Muur voorbereiding</h4>
+                <p class="price">€5-10/m²</p>
+                <p data-key="services.wall_prep.desc">Reiniging en primer</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="wood_paint"
+              data-price-min="11"
+              data-price-max="20"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-wood-paint"
+              />
+              <label for="service-wood-paint" class="service-label">
+                <h4 data-key="services.wood_paint">Houtwerk schilderen</h4>
+                <p class="price">€11-20/m²</p>
+                <p data-key="services.wood_paint.desc">
+                  Houten producten met verf
+                </p>
+              </label>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 3: ГИПСОКАРТОН -->
+          <div class="service-category">
+            <h3 data-key="services.category.drywall">Gipsplaten montage</h3>
+
+            <!-- ПРЕДВАРИТЕЛЬНАЯ СТЕНА -->
+            <div class="service-subcategory">
+              <h4 data-key="services.subcategory.prewall">Voorzetwand</h4>
+
+              <div
+                class="service-card"
+                data-service="drywall_standard"
+                data-price-min="60"
+                data-price-max="75"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-drywall-std"
+                />
+                <label for="service-drywall-std" class="service-label">
+                  <h5 data-key="services.drywall_standard">
+                    Standaard gipsplaat
+                  </h5>
+                  <p class="price">€60-75/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="drywall_water"
+                data-price-min="70"
+                data-price-max="85"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-drywall-water"
+                />
+                <label for="service-drywall-water" class="service-label">
+                  <h5 data-key="services.drywall_water">Waterwerend</h5>
+                  <p class="price">€70-85/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="drywall_fire"
+                data-price-min="78"
+                data-price-max="95"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-drywall-fire"
+                />
+                <label for="service-drywall-fire" class="service-label">
+                  <h5 data-key="services.drywall_fire">Brandwerend</h5>
+                  <p class="price">€78-95/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="drywall_acoustic"
+                data-price-min="85"
+                data-price-max="105"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-drywall-acoustic"
+                />
+                <label for="service-drywall-acoustic" class="service-label">
+                  <h5 data-key="services.drywall_acoustic">Akoestisch</h5>
+                  <p class="price">€85-105/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="drywall_impact"
+                data-price-min="90"
+                data-price-max="115"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-drywall-impact"
+                />
+                <label for="service-drywall-impact" class="service-label">
+                  <h5 data-key="services.drywall_impact">Stootvast</h5>
+                  <p class="price">€90-115/m²</p>
+                </label>
+              </div>
+            </div>
+
+            <!-- ПЕРЕГОРОДКА -->
+            <div class="service-subcategory">
+              <h4 data-key="services.subcategory.partition">Scheidingswand</h4>
+
+              <div
+                class="service-card"
+                data-service="partition_standard"
+                data-price-min="60"
+                data-price-max="75"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-partition-std"
+                />
+                <label for="service-partition-std" class="service-label">
+                  <h5 data-key="services.partition_standard">
+                    Standaard scheidingswand
+                  </h5>
+                  <p class="price">€60-75/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="partition_water"
+                data-price-min="70"
+                data-price-max="85"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-partition-water"
+                />
+                <label for="service-partition-water" class="service-label">
+                  <h5 data-key="services.partition_water">Waterwerend</h5>
+                  <p class="price">€70-85/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="partition_fire"
+                data-price-min="78"
+                data-price-max="95"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-partition-fire"
+                />
+                <label for="service-partition-fire" class="service-label">
+                  <h5 data-key="services.partition_fire">Brandwerend</h5>
+                  <p class="price">€78-95/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="partition_acoustic"
+                data-price-min="85"
+                data-price-max="105"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-partition-acoustic"
+                />
+                <label for="service-partition-acoustic" class="service-label">
+                  <h5 data-key="services.partition_acoustic">Akoestisch</h5>
+                  <p class="price">€85-105/m²</p>
+                </label>
+              </div>
+            </div>
+
+            <!-- ПОЛНЫЙ МОНТАЖ -->
+            <div class="service-subcategory">
+              <h4 data-key="services.subcategory.fullwall">
+                Volledige wandopbouw
+              </h4>
+
+              <div
+                class="service-card"
+                data-service="wall_attic"
+                data-price-min="55"
+                data-price-max="70"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-attic"
+                />
+                <label for="service-attic" class="service-label">
+                  <h5 data-key="services.wall_attic">
+                    Zolderwand zonder isolatie
+                  </h5>
+                  <p class="price">€55-70/m²</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="wall_insulation"
+                data-price-min="78"
+                data-price-max="95"
+                data-unit="m²"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-insulation"
+                />
+                <label for="service-insulation" class="service-label">
+                  <h5 data-key="services.wall_insulation">Wand met isolatie</h5>
+                  <p class="price">€78-95/m²</p>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 4: ПОТОЛКИ -->
+          <div class="service-category">
+            <h3 data-key="services.category.ceilings">Plafonds</h3>
+
+            <div
+              class="service-card"
+              data-service="ceiling_drywall"
+              data-price-min="15"
+              data-price-max="23"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-ceiling-drywall"
+              />
+              <label for="service-ceiling-drywall" class="service-label">
+                <h4 data-key="services.ceiling_drywall">Gipsplaten plafond</h4>
+                <p class="price">€15-23/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="suspended_ceiling"
+              data-price-min="25"
+              data-price-max="40"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-suspended"
+              />
+              <label for="service-suspended" class="service-label">
+                <h4 data-key="services.suspended_ceiling">Hangplafond</h4>
+                <p class="price">€25-40/m²</p>
+              </label>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 5: ПЛИНТУСЫ -->
+          <div class="service-category">
+            <h3 data-key="services.category.baseboards">Plinten</h3>
+
+            <!-- НАПОЛЬНЫЕ -->
+            <div class="service-subcategory">
+              <h4 data-key="services.subcategory.floor_baseboards">
+                Vloerplinten
+              </h4>
+
+              <div
+                class="service-card"
+                data-service="baseboard_install"
+                data-price-min="8"
+                data-price-max="15"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-baseboard"
+                />
+                <label for="service-baseboard" class="service-label">
+                  <h5 data-key="services.baseboard_install">
+                    Nieuwe plinten plaatsen
+                  </h5>
+                  <p class="price">€8-15/m</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="baseboard_replace"
+                data-price-min="12"
+                data-price-max="20"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-baseboard-replace"
+                />
+                <label for="service-baseboard-replace" class="service-label">
+                  <h5 data-key="services.baseboard_replace">
+                    Volledige vervanging
+                  </h5>
+                  <p class="price">€12-20/m</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="baseboard_uneven"
+                data-price-min="14"
+                data-price-max="24"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-baseboard-uneven"
+                />
+                <label for="service-baseboard-uneven" class="service-label">
+                  <h5 data-key="services.baseboard_uneven">Op oneffen vloer</h5>
+                  <p class="price">€14-24/m</p>
+                </label>
+              </div>
+            </div>
+
+            <!-- ПОТОЛОЧНЫЕ -->
+            <div class="service-subcategory">
+              <h4 data-key="services.subcategory.ceiling_baseboards">
+                Plafondlijsten
+              </h4>
+
+              <div
+                class="service-card"
+                data-service="crown_simple"
+                data-price-min="10"
+                data-price-max="16"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-crown-simple"
+                />
+                <label for="service-crown-simple" class="service-label">
+                  <h5 data-key="services.crown_simple">
+                    Eenvoudige kroonlijst
+                  </h5>
+                  <p class="price">€10-16/m</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="crown_ornament"
+                data-price-min="15"
+                data-price-max="28"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-crown-ornament"
+                />
+                <label for="service-crown-ornament" class="service-label">
+                  <h5 data-key="services.crown_ornament">
+                    Ornamentale kroonlijst
+                  </h5>
+                  <p class="price">€15-28/m</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="crown_poly"
+                data-price-min="12"
+                data-price-max="21"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-crown-poly"
+                />
+                <label for="service-crown-poly" class="service-label">
+                  <h5 data-key="services.crown_poly">Polyurethaan</h5>
+                  <p class="price">€12-21/m</p>
+                </label>
+              </div>
+
+              <div
+                class="service-card"
+                data-service="crown_high"
+                data-price-min="14"
+                data-price-max="26"
+                data-unit="m"
+              >
+                <input
+                  type="checkbox"
+                  class="service-checkbox"
+                  id="service-crown-high"
+                />
+                <label for="service-crown-high" class="service-label">
+                  <h5 data-key="services.crown_high">Tot 3 meter hoogte</h5>
+                  <p class="price">€14-26/m</p>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 6: ЛАМИНАТ -->
+          <div class="service-category">
+            <h3 data-key="services.category.laminate">Laminaat</h3>
+
+            <div
+              class="service-card"
+              data-service="laminate_basic"
+              data-price-min="5"
+              data-price-max="12"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-basic"
+              />
+              <label for="service-laminate-basic" class="service-label">
+                <h4 data-key="services.laminate_basic">Basis leggen</h4>
+                <p class="price">€5-12/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_underlay"
+              data-price-min="9"
+              data-price-max="17"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-underlay"
+              />
+              <label for="service-laminate-underlay" class="service-label">
+                <h4 data-key="services.laminate_underlay">Met ondervloer</h4>
+                <p class="price">€9-17/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_full"
+              data-price-min="11"
+              data-price-max="19"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-full"
+              />
+              <label for="service-laminate-full" class="service-label">
+                <h4 data-key="services.laminate_full">
+                  Met ondervloer en ondervloer
+                </h4>
+                <p class="price">€11-19/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_baseboards"
+              data-price-min="12"
+              data-price-max="21"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-baseboards"
+              />
+              <label for="service-laminate-baseboards" class="service-label">
+                <h4 data-key="services.laminate_baseboards">Met plinten</h4>
+                <p class="price">€12-21/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_mdf"
+              data-price-min="13"
+              data-price-max="23"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-mdf"
+              />
+              <label for="service-laminate-mdf" class="service-label">
+                <h4 data-key="services.laminate_mdf">Met hoge MDF plinten</h4>
+                <p class="price">€13-23/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_complex"
+              data-price-min="18"
+              data-price-max="30"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-complex"
+              />
+              <label for="service-laminate-complex" class="service-label">
+                <h4 data-key="services.laminate_complex">Complexe leggen</h4>
+                <p class="price">€18-30/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="laminate_herringbone"
+              data-price-min="28"
+              data-price-max="42"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-laminate-herringbone"
+              />
+              <label for="service-laminate-herringbone" class="service-label">
+                <h4 data-key="services.laminate_herringbone">Visgraat</h4>
+                <p class="price">€28-42/m²</p>
+              </label>
+            </div>
+          </div>
+
+          <!-- КАТЕГОРИЯ 7: ПАРКЕТ -->
+          <div class="service-category">
+            <h3 data-key="services.category.parquet">Parket</h3>
+
+            <div
+              class="service-card"
+              data-service="parquet_floating"
+              data-price-min="35"
+              data-price-max="48"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-parquet-floating"
+              />
+              <label for="service-parquet-floating" class="service-label">
+                <h4 data-key="services.parquet_floating">Zwevend leggen</h4>
+                <p class="price">€35-48/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="parquet_glue"
+              data-price-min="45"
+              data-price-max="62"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-parquet-glue"
+              />
+              <label for="service-parquet-glue" class="service-label">
+                <h4 data-key="services.parquet_glue">Lijmleggen</h4>
+                <p class="price">€45-62/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="parquet_solid"
+              data-price-min="55"
+              data-price-max="78"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-parquet-solid"
+              />
+              <label for="service-parquet-solid" class="service-label">
+                <h4 data-key="services.parquet_solid">Massief plank</h4>
+                <p class="price">€55-78/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="parquet_herringbone"
+              data-price-min="45"
+              data-price-max="62"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-parquet-herringbone"
+              />
+              <label for="service-parquet-herringbone" class="service-label">
+                <h4 data-key="services.parquet_herringbone">Parket visgraat</h4>
+                <p class="price">€45-62/m²</p>
+              </label>
+            </div>
+
+            <div
+              class="service-card"
+              data-service="parquet_french"
+              data-price-min="58"
+              data-price-max="80"
+              data-unit="m²"
+            >
+              <input
+                type="checkbox"
+                class="service-checkbox"
+                id="service-parquet-french"
+              />
+              <label for="service-parquet-french" class="service-label">
+                <h4 data-key="services.parquet_french">Franse visgraat</h4>
+                <p class="price">€58-80/m²</p>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- КАЛЬКУЛЯТОР -->
+        <div class="calculator-sidebar">
+          <h3 data-key="calculator.title">Uw Selectie</h3>
+          <div id="selected-services" class="selected-list">
+            <p class="empty-message" data-key="calculator.empty">
+              Geen diensten geselecteerd
+            </p>
+          </div>
+          <div class="calculator-total">
+            <div class="total-row">
+              <span data-key="calculator.total">Geschatte prijs:</span>
+              <span class="total-price">€0</span>
+            </div>
+            <p class="calculator-note" data-key="calculator.note">
+              * Prijzen zijn indicatief en kunnen variëren
+            </p>
+          </div>
+          <button class="calculator-cta" data-key="calculator.cta">
+            Offerte aanvragen
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="footer-col">
+        <h3 data-key="footer.company">Bedrijfsinformatie</h3>
+        <p>👤 ArthurBauwt</p>
+        <p>📍 Amsterdam, Nederland</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-key="footer.contact">Contactgegevens</h3>
+        <p>📞 your phone</p>
+        <p>📧 your email</p>
+        <button class="cta-btn" data-key="cta">Contact Opnemen</button>
+      </div>
+    </footer>
+
+    <div id="contactModal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="close-modal">✕</button>
+        <h2 data-key="modal.contact.title">Contact Formulier</h2>
+        <form class="contact-form" id="modalForm">
+          <input
+            type="text"
+            name="name"
+            placeholder="Naam"
+            data-key="form.name"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="E-mail"
+            data-key="form.email"
+            required
+          />
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Telefoon"
+            data-key="form.phone"
+            required
+          />
+          <textarea
+            name="message"
+            placeholder="Bericht"
+            data-key="form.message"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit" data-key="form.submit">Versturen</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+      emailjs.init("");
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/calculator.js"></script>
+  </body>
+</html>

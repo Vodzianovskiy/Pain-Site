@@ -1,0 +1,259 @@
+.services-container {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.service-card {
+  position: relative;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.service-checkbox {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  accent-color: #3498db;
+  z-index: 2;
+}
+
+.service-card.selected {
+  border: 2px solid #3498db;
+  background-color: #f0f8ff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(52, 152, 219, 0.2);
+}
+
+.service-label {
+  cursor: pointer;
+  display: block;
+}
+
+.calculator-sidebar {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  border: #2980b9 solid 1px;
+}
+
+.calculator-sidebar h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+}
+
+.selected-list {
+  min-height: 200px;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  color: #95a5a6;
+  text-align: center;
+  padding: 40px 20px;
+  font-style: italic;
+}
+
+.selected-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.selected-item-name {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.selected-item-price {
+  color: #3498db;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.calculator-total {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.total-row span:first-child {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.total-price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #27ae60;
+}
+
+.calculator-note {
+  font-size: 12px;
+  color: #7f8c8d;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.calculator-cta {
+  width: 100%;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calculator-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+.calculator-cta:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-sidebar {
+    position: relative;
+    top: 0;
+    max-height: none;
+  }
+}
+
+.area-input-container {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.area-input-label {
+  font-size: 13px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.area-input {
+  width: 80px;
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  transition: border-color 0.3s ease;
+}
+
+.area-input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.area-unit {
+  font-size: 13px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.modal-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.modal-btn-cancel {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.modal-btn-cancel:hover {
+  background-color: #d0d0d0;
+  transform: translateY(-1px);
+}
+
+.modal-btn-confirm {
+  background-color: #4caf50;
+  color: white;
+}
+
+.modal-btn-confirm:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.price-disclaimer-modal .warning-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.price-disclaimer-modal .warning-modal-content {
+  max-width: 500px;
+}
+
+.price-disclaimer-modal p {
+  line-height: 1.6;
+  color: #555;
+}

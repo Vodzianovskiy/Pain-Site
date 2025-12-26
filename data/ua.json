@@ -1,0 +1,160 @@
+{
+  "title": "ArthurBauwt - Професійні послуги з фарбування в Нідерландах",
+  "nav.home": "Головна",
+  "nav.projects": "Проєкти",
+  "nav.services": "Послуги",
+  "nav.contact": "Контакти",
+  "cta": "Зв'язатися з нами",
+  "projects.title": "Наші роботи",
+  "services.title": "Наші послуги та ціни",
+  "services.interior": "Внутрішні малярні роботи",
+  "services.interior.desc": "Професійне фарбування стін та стель у приміщенні",
+  "services.exterior": "Зовнішні малярні роботи",
+  "services.exterior.desc": "Довговічні зовнішні роботи для фасадів та рам",
+  "services.wallpaper": "Видалення шпалер",
+  "services.wallpaper.desc": "Професійне видалення старих шпалер",
+  "services.wallprep": "Підготовка стін",
+  "services.wallprep.desc": "Вирівнювання та підготовка стін до фарбування",
+  "services.wood": "Фарбування дерев'яних виробів",
+  "services.wood.desc": "Обробка дверей, рам та інших дерев'яних елементів",
+  "services.ceiling": "Фарбування стель",
+  "services.ceiling.desc": "Професійне фарбування стель з ідеальним покриттям",
+  "footer.company": "Інформація про компанію",
+  "footer.contact": "Контактна інформація",
+  "form.name": "Ім'я",
+  "form.email": "Електронна пошта",
+  "form.phone": "Телефон",
+  "form.message": "Повідомлення",
+  "form.submit": "Відправити",
+  "modal.contact.title": "Контактна форма",
+  "modal.project.services": "Використані послуги",
+  "modal.project.duration": "Тривалість",
+  "duration.days": "днів",
+  "duration.day": "день",
+  "calculator.title": "Ваш Вибір",
+  "calculator.empty": "Послуги не вибрано",
+  "calculator.total": "Орієнтовна ціна:",
+  "calculator.note": "* Ціни є орієнтовними та можуть змінюватись",
+  "calculator.cta": "Запросити Пропозицію",
+
+  "services.category.painting": "Малярні роботи",
+  "services.category.interior": "Внутрішні роботи",
+  "services.category.drywall": "Монтаж гіпсокартону",
+  "services.category.ceilings": "Стелі",
+  "services.category.baseboards": "Плінтуси",
+  "services.category.laminate": "Ламінат",
+  "services.category.parquet": "Паркет",
+
+  "services.subcategory.prewall": "Попередня стіна",
+  "services.subcategory.partition": "Перегородка",
+  "services.subcategory.fullwall": "Повний монтаж стіни",
+  "services.subcategory.floor_baseboards": "Підлогові плінтуси",
+  "services.subcategory.ceiling_baseboards": "Стельові плінтуси",
+
+  "services.wallpaper_install": "Поклейка шпалер",
+  "services.wallpaper_install.desc": "Стандартні шпалери з матеріалом",
+
+  "services.spray_painting": "Фарбування розпиленням",
+  "services.spray_painting.desc": "Розпилення з фарбою",
+
+  "services.ceiling_paint": "Фарбування стелі",
+  "services.ceiling_paint.desc": "Стеля з фарбою",
+
+  "services.stairs_paint": "Фарбування сходів",
+  "services.stairs_paint.desc": "Повні сходи з фарбою",
+
+  "services.latex_walls": "Латексна фарба для стін",
+  "services.latex_walls.desc": "Латексні стіни з фарбою",
+
+  "services.plaster_work": "Штукатурні роботи",
+  "services.plaster_work.desc": "Штукатурка з матеріалом",
+
+  "services.drywall_spackling": "Шпаклівка гіпсокартону",
+  "services.drywall_spackling.desc": "Базова шпаклівка з матеріалом",
+
+  "services.drywall_paint": "Фарбування гіпсокартону",
+  "services.drywall_paint.desc": "Гіпсокартон з фарбою",
+
+  "services.wallpaper_drywall": "Шпалери на гіпсокартон",
+  "services.wallpaper_drywall.desc": "Поклейка шпалер на гіпсокартон з матеріалом",
+
+  "services.wallpaper_remove": "Видалення шпалер",
+  "services.wallpaper_remove.desc": "Демонтаж шпалер",
+
+  "services.wall_prep": "Підготовка стін",
+  "services.wall_prep.desc": "Очищення та грунтування",
+
+  "services.wood_paint": "Фарбування дерева",
+  "services.wood_paint.desc": "Дерев'яні вироби з фарбою",
+
+  "services.drywall_standard": "Стандартний гіпсокартон",
+  "services.drywall_water": "Вологостійкий",
+  "services.drywall_fire": "Вогнестійкий",
+  "services.drywall_acoustic": "Акустичний",
+  "services.drywall_impact": "Ударостійкий",
+
+  "services.partition_standard": "Стандартна перегородка",
+  "services.partition_water": "Вологостійка",
+  "services.partition_fire": "Вогнестійка",
+  "services.partition_acoustic": "Акустична",
+
+  "services.wall_attic": "Стіна горища без ізоляції",
+  "services.wall_insulation": "Стіна з ізоляцією",
+
+  "services.ceiling_drywall": "Гіпсокартонна стеля",
+  "services.suspended_ceiling": "Підвісна стеля",
+
+  "services.baseboard_install": "Встановлення нових плінтусів",
+  "services.baseboard_replace": "Повна заміна",
+  "services.baseboard_uneven": "На нерівній підлозі",
+
+  "services.crown_simple": "Прості карниз",
+  "services.crown_ornament": "Орнаментальний карниз",
+  "services.crown_poly": "Поліуретан",
+  "services.crown_high": "До 3 метрів висоти",
+
+  "services.laminate_basic": "Базова укладка",
+  "services.laminate_underlay": "З підкладкою",
+  "services.laminate_full": "З підкладкою та прокладкою",
+  "services.laminate_baseboards": "З плінтусами",
+  "services.laminate_mdf": "З високими MDF плінтусами",
+  "services.laminate_complex": "Складна укладка",
+  "services.laminate_herringbone": "Ялинка",
+
+  "services.parquet_floating": "Плаваюча укладка",
+  "services.parquet_glue": "Клейова укладка",
+  "services.parquet_solid": "Масивна дошка",
+  "services.parquet_herringbone": "Паркет ялинкою",
+  "services.parquet_french": "Французька ялинка",
+  "calculator.areaLabel": "Площа:",
+
+  "modals.noServices.title": "Послуги не вибрано",
+  "modals.noServices.text": "Будь ласка, оберіть послуги, які вас цікавлять, перед тим як запросити пропозицію.",
+  "modals.noServices.button": "Зрозуміло",
+
+  "modals.priceDisclaimer.title": "💰 Інформація про ціни",
+  "modals.priceDisclaimer.text": "Зверніть увагу: Всі ціни є попередніми і можуть змінюватися залежно від конкретних вимог вашого проєкту. Остаточне кошторис буде надано після огляду.",
+  "modals.priceDisclaimer.confirm": "Зрозуміло, продовжити",
+  "modals.priceDisclaimer.cancel": "Скасувати",
+
+  "contact.messageTemplate": "Мене цікавлять: {services}",
+
+  "projects.before": "До",
+  "projects.after": "Після",
+
+  "hero.title": "Професійні малярські послуги в Нідерландах",
+  "hero.desc": "Високоякісні малярські роботи для інтер'єру та екстер'єру. Ми забезпечуємо відмінну якість для будинків та бізнесу.",
+  "hero.features.fast": "Якість та швидкість",
+  "hero.features.experience": "Понад 10 років досвіду",
+  "hero.features.clients": "Багато задоволених клієнтів",
+  "hero.features.price": "Чесні та прозорі ціни",
+  "hero.features.quality": "Найвища якість гарантована",
+  "hero.features.projects": "50+ завершених проєктів",
+  "hero.form.title": "🎨 Запросити безкоштовну пропозицію",
+
+  "form.sending": "Надсилання...",
+  "form.error": "Щось пішло не так. Спробуйте пізніше. ❌",
+  "form.success.title": "Дякуємо!",
+  "form.success.text": "Ваше повідомлення успішно надіслано. Ми зв'яжемося з вами якомога швидше.",
+  "form.success.button": "Закрити"
+}

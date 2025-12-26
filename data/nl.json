@@ -1,0 +1,160 @@
+{
+  "title": "ArthurBauwt - Professionele Schilderdiensten in Nederland",
+  "nav.home": "Home",
+  "nav.projects": "Projecten",
+  "nav.services": "Diensten",
+  "nav.contact": "Contact",
+  "cta": "Contact Opnemen",
+  "projects.title": "Ons Werk",
+  "services.title": "Onze Diensten & Prijzen",
+  "services.interior": "Interieur schilderwerk",
+  "services.interior.desc": "Professioneel schilderen van muren en plafonds binnen",
+  "services.exterior": "Exterieur schilderen",
+  "services.exterior.desc": "Duurzaam buitenschilderwerk voor gevels en kozijnen",
+  "services.wallpaper": "Behang verwijderen",
+  "services.wallpaper.desc": "Vakkundig verwijderen van oud behang",
+  "services.wallprep": "Wand voorbereiding",
+  "services.wallprep.desc": "Muren egaliseren en voorbereiden voor schilderwerk",
+  "services.wood": "Houtwerk schilderen",
+  "services.wood.desc": "Deuren, kozijnen en andere houtwerk behandelen",
+  "services.ceiling": "Plafondschilderwerk",
+  "services.ceiling.desc": "Plafonds vakkundig schilderen met perfecte afwerking",
+  "footer.company": "Bedrijfsinformatie",
+  "footer.contact": "Contactgegevens",
+  "form.name": "Naam",
+  "form.email": "E-mail",
+  "form.phone": "Telefoon",
+  "form.message": "Bericht",
+  "form.submit": "Versturen",
+  "modal.contact.title": "Contact Formulier",
+  "modal.project.services": "Diensten gebruikt",
+  "modal.project.duration": "Duur",
+  "duration.days": "dagen",
+  "duration.day": "dag",
+  "calculator.title": "Uw Selectie",
+  "calculator.empty": "Geen diensten geselecteerd",
+  "calculator.total": "Geschatte prijs:",
+  "calculator.note": "* Prijzen zijn indicatief en kunnen variëren",
+  "calculator.cta": "Offerte aanvragen",
+
+  "services.category.painting": "Schilderwerk",
+  "services.category.interior": "Interieur werken",
+  "services.category.drywall": "Gipsplaten montage",
+  "services.category.ceilings": "Plafonds",
+  "services.category.baseboards": "Plinten",
+  "services.category.laminate": "Laminaat",
+  "services.category.parquet": "Parket",
+
+  "services.subcategory.prewall": "Voorzetwand",
+  "services.subcategory.partition": "Scheidingswand",
+  "services.subcategory.fullwall": "Volledige wandopbouw",
+  "services.subcategory.floor_baseboards": "Vloerplinten",
+  "services.subcategory.ceiling_baseboards": "Plafondlijsten",
+
+  "services.wallpaper_install": "Behang plakken",
+  "services.wallpaper_install.desc": "Standaard behang met materiaal",
+
+  "services.spray_painting": "Spuitwerk",
+  "services.spray_painting.desc": "Spuiten met verf",
+
+  "services.ceiling_paint": "Plafond schilderen",
+  "services.ceiling_paint.desc": "Plafond met verf",
+
+  "services.stairs_paint": "Trap schilderen",
+  "services.stairs_paint.desc": "Volledige trap met verf",
+
+  "services.latex_walls": "Latex muurverf",
+  "services.latex_walls.desc": "Latex wanden met verf",
+
+  "services.plaster_work": "Stucwerk",
+  "services.plaster_work.desc": "Stucwerk met materiaal",
+
+  "services.drywall_spackling": "Gipsplaten spacen",
+  "services.drywall_spackling.desc": "Basis spacen met materiaal",
+
+  "services.drywall_paint": "Gipsplaat schilderen",
+  "services.drywall_paint.desc": "Gipsplaat met verf",
+
+  "services.wallpaper_drywall": "Behang op gipsplaat",
+  "services.wallpaper_drywall.desc": "Behang plakken op gipsplaat met materiaal",
+
+  "services.wallpaper_remove": "Behang verwijderen",
+  "services.wallpaper_remove.desc": "Behang verwijdering",
+
+  "services.wall_prep": "Muur voorbereiding",
+  "services.wall_prep.desc": "Reiniging en primer",
+
+  "services.wood_paint": "Houtwerk schilderen",
+  "services.wood_paint.desc": "Houten producten met verf",
+
+  "services.drywall_standard": "Standaard gipsplaat",
+  "services.drywall_water": "Waterwerend",
+  "services.drywall_fire": "Brandwerend",
+  "services.drywall_acoustic": "Akoestisch",
+  "services.drywall_impact": "Stootvast",
+
+  "services.partition_standard": "Standaard scheidingswand",
+  "services.partition_water": "Waterwerend",
+  "services.partition_fire": "Brandwerend",
+  "services.partition_acoustic": "Akoestisch",
+
+  "services.wall_attic": "Zolderwand zonder isolatie",
+  "services.wall_insulation": "Wand met isolatie",
+
+  "services.ceiling_drywall": "Gipsplaten plafond",
+  "services.suspended_ceiling": "Hangplafond",
+
+  "services.baseboard_install": "Nieuwe plinten plaatsen",
+  "services.baseboard_replace": "Volledige vervanging",
+  "services.baseboard_uneven": "Op oneffen vloer",
+
+  "services.crown_simple": "Eenvoudige kroonlijst",
+  "services.crown_ornament": "Ornamentale kroonlijst",
+  "services.crown_poly": "Polyurethaan",
+  "services.crown_high": "Tot 3 meter hoogte",
+
+  "services.laminate_basic": "Basis leggen",
+  "services.laminate_underlay": "Met ondervloer",
+  "services.laminate_full": "Met ondervloer en ondervloer",
+  "services.laminate_baseboards": "Met plinten",
+  "services.laminate_mdf": "Met hoge MDF plinten",
+  "services.laminate_complex": "Complexe leggen",
+  "services.laminate_herringbone": "Visgraat",
+
+  "services.parquet_floating": "Zwevend leggen",
+  "services.parquet_glue": "Lijmleggen",
+  "services.parquet_solid": "Massief plank",
+  "services.parquet_herringbone": "Parket visgraat",
+  "services.parquet_french": "Franse visgraat",
+  "calculator.areaLabel": "Oppervlakte:",
+
+  "modals.noServices.title": "Geen diensten geselecteerd",
+  "modals.noServices.text": "Selecteer eerst de diensten waarin u geïnteresseerd bent voordat u een offerte aanvraagt.",
+  "modals.noServices.button": "Begrepen",
+
+  "modals.priceDisclaimer.title": "💰 Prijsinformatie",
+  "modals.priceDisclaimer.text": "Let op: Alle getoonde prijzen zijn voorlopig en kunnen variëren afhankelijk van de specifieke vereisten van uw project. Een definitieve offerte wordt gegeven na inspectie.",
+  "modals.priceDisclaimer.confirm": "Begrepen, doorgaan",
+  "modals.priceDisclaimer.cancel": "Annuleren",
+
+  "contact.messageTemplate": "Ik ben geïnteresseerd in: {services}",
+
+  "projects.before": "Voor",
+  "projects.after": "Na",
+
+  "hero.title": "Professionele Schilderdiensten in Nederland",
+  "hero.desc": "Hoogwaardige schilderwerken voor interieur en exterieur. Wij leveren uitstekende kwaliteit voor woningen en bedrijven.",
+  "hero.features.fast": "Kwaliteit en snelheid",
+  "hero.features.experience": "Meer dan 10 jaar ervaring",
+  "hero.features.clients": "Veel tevreden klanten",
+  "hero.features.price": "Eerlijke en transparante prijzen",
+  "hero.features.quality": "Hoogste kwaliteit gegarandeerd",
+  "hero.features.projects": "50+ voltooide projecten",
+  "hero.form.title": "🎨 Vraag gratis offerte aan",
+
+  "form.sending": "Verzenden...",
+  "form.error": "Er is iets misgegaan. Probeer het later opnieuw. ❌",
+  "form.success.title": "Bedankt!",
+  "form.success.text": "Uw bericht is succesvol verzonden. We nemen zo snel mogelijk contact met u op.",
+  "form.success.button": "Sluiten"
+}

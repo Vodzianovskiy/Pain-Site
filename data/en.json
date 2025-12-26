@@ -1,0 +1,161 @@
+{
+  "title": "ArthurBauwt - Professional Painting Services in the Netherlands",
+  "nav.home": "Home",
+  "nav.projects": "Projects",
+  "nav.services": "Services",
+  "nav.contact": "Contact",
+  "cta": "Contact Us",
+  "projects.title": "Our Work",
+  "services.title": "Our Services & Pricing",
+  "services.interior": "Interior painting",
+  "services.interior.desc": "Professional painting of walls and ceilings indoors",
+  "services.exterior": "Exterior painting",
+  "services.exterior.desc": "Durable exterior painting for facades and frames",
+  "services.wallpaper": "Wallpaper removal",
+  "services.wallpaper.desc": "Expert removal of old wallpaper",
+  "services.wallprep": "Wall preparation",
+  "services.wallprep.desc": "Smoothing and preparing walls for painting",
+  "services.wood": "Woodwork painting",
+  "services.wood.desc": "Treating doors, frames and other woodwork",
+  "services.ceiling": "Ceiling painting",
+  "services.ceiling.desc": "Expert ceiling painting with perfect finish",
+  "footer.company": "Company Information",
+  "footer.contact": "Contact Details",
+  "form.name": "Name",
+  "form.email": "Email",
+  "form.phone": "Phone",
+  "form.message": "Message",
+  "form.submit": "Submit",
+  "modal.contact.title": "Contact Form",
+  "modal.project.services": "Services Used",
+  "modal.project.duration": "Duration",
+  "duration.days": "days",
+  "duration.day": "day",
+  "calculator.title": "Your Selection",
+  "calculator.empty": "No services selected",
+  "calculator.total": "Estimated price:",
+  "calculator.note": "* Prices are indicative and may vary",
+  "calculator.cta": "Request Quote",
+
+  "services.category.painting": "Painting work",
+  "services.category.interior": "Interior work",
+  "services.category.drywall": "Drywall installation",
+  "services.category.ceilings": "Ceilings",
+  "services.category.baseboards": "Baseboards",
+  "services.category.laminate": "Laminate",
+  "services.category.parquet": "Parquet",
+
+  "services.subcategory.prewall": "Pre-wall",
+  "services.subcategory.partition": "Partition wall",
+  "services.subcategory.fullwall": "Complete wall construction",
+  "services.subcategory.floor_baseboards": "Floor baseboards",
+  "services.subcategory.ceiling_baseboards": "Crown moldings",
+
+  "services.wallpaper_install": "Wallpaper installation",
+  "services.wallpaper_install.desc": "Standard wallpaper with material",
+
+  "services.spray_painting": "Spray painting",
+  "services.spray_painting.desc": "Spraying with paint",
+
+  "services.ceiling_paint": "Ceiling painting",
+  "services.ceiling_paint.desc": "Ceiling with paint",
+
+  "services.stairs_paint": "Stairs painting",
+  "services.stairs_paint.desc": "Complete stairs with paint",
+
+  "services.latex_walls": "Latex wall paint",
+  "services.latex_walls.desc": "Latex walls with paint",
+
+  "services.plaster_work": "Plasterwork",
+  "services.plaster_work.desc": "Plasterwork with material",
+
+  "services.drywall_spackling": "Drywall spackling",
+  "services.drywall_spackling.desc": "Basic spackling with material",
+
+  "services.drywall_paint": "Drywall painting",
+  "services.drywall_paint.desc": "Drywall with paint",
+
+  "services.wallpaper_drywall": "Wallpaper on drywall",
+  "services.wallpaper_drywall.desc": "Wallpaper installation on drywall with material",
+
+  "services.wallpaper_remove": "Wallpaper removal",
+  "services.wallpaper_remove.desc": "Wallpaper removal",
+
+  "services.wall_prep": "Wall preparation",
+  "services.wall_prep.desc": "Cleaning and primer",
+
+  "services.wood_paint": "Woodwork painting",
+  "services.wood_paint.desc": "Wooden products with paint",
+
+  "services.drywall_standard": "Standard drywall",
+  "services.drywall_water": "Water-resistant",
+  "services.drywall_fire": "Fire-resistant",
+  "services.drywall_acoustic": "Acoustic",
+  "services.drywall_impact": "Impact-resistant",
+
+  "services.partition_standard": "Standard partition",
+  "services.partition_water": "Water-resistant",
+  "services.partition_fire": "Fire-resistant",
+  "services.partition_acoustic": "Acoustic",
+
+  "services.wall_attic": "Attic wall without insulation",
+  "services.wall_insulation": "Wall with insulation",
+
+  "services.ceiling_drywall": "Drywall ceiling",
+  "services.suspended_ceiling": "Suspended ceiling",
+
+  "services.baseboard_install": "New baseboard installation",
+  "services.baseboard_replace": "Complete replacement",
+  "services.baseboard_uneven": "On uneven floor",
+
+  "services.crown_simple": "Simple crown molding",
+  "services.crown_ornament": "Ornamental crown molding",
+  "services.crown_poly": "Polyurethane",
+  "services.crown_high": "Up to 3 meters height",
+
+  "services.laminate_basic": "Basic installation",
+  "services.laminate_underlay": "With underlay",
+  "services.laminate_full": "With underlay and padding",
+  "services.laminate_baseboards": "With baseboards",
+  "services.laminate_mdf": "With high MDF baseboards",
+  "services.laminate_complex": "Complex installation",
+  "services.laminate_herringbone": "Herringbone",
+
+  "services.parquet_floating": "Floating installation",
+  "services.parquet_glue": "Glue installation",
+  "services.parquet_solid": "Solid plank",
+  "services.parquet_herringbone": "Parquet herringbone",
+  "services.parquet_french": "French herringbone",
+
+  "calculator.areaLabel": "Area:",
+
+  "modals.noServices.title": "No Services Selected",
+  "modals.noServices.text": "Please select the services you are interested in before requesting a quote.",
+  "modals.noServices.button": "Got it",
+
+  "modals.priceDisclaimer.title": "💰 Price Information",
+  "modals.priceDisclaimer.text": "Please note: All prices shown are preliminary and may vary depending on your project's specific requirements. A final quote will be provided after inspection.",
+  "modals.priceDisclaimer.confirm": "Understood, continue",
+  "modals.priceDisclaimer.cancel": "Cancel",
+
+  "contact.messageTemplate": "I am interested in: {services}",
+
+  "projects.before": "Before",
+  "projects.after": "After",
+
+  "hero.title": "Professional Painting Services in the Netherlands",
+  "hero.desc": "High-quality painting work for interior and exterior. We deliver excellent quality for homes and businesses.",
+  "hero.features.fast": "Quality and speed",
+  "hero.features.experience": "More than 10 years of experience",
+  "hero.features.clients": "Many satisfied customers",
+  "hero.features.price": "Fair and transparent prices",
+  "hero.features.quality": "Highest quality guaranteed",
+  "hero.features.projects": "50+ completed projects",
+  "hero.form.title": "🎨 Request free quote",
+
+  "form.sending": "Sending...",
+  "form.error": "Something went wrong. Please try again later. ❌",
+  "form.success.title": "Thank You!",
+  "form.success.text": "Your message has been sent successfully. We will contact you as soon as possible.",
+  "form.success.button": "Close"
+}

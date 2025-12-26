@@ -1,0 +1,152 @@
+@media (max-width: 768px) {
+  .nav,
+  .lang-switcher,
+  .header .cta-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    min-width: 280px;
+  }
+
+  .modal-content {
+    width: 95%;
+    padding: 1.5rem;
+  }
+
+  .gallery-prev,
+  .gallery-next {
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 80%;
+  max-width: 350px;
+  height: 100vh;
+  background: white;
+  box-shadow: -5px 0 20px rgba(0,0,0,0.3);
+  z-index: 300;
+  padding: 2rem;
+  animation: slideInRight 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.mobile-menu.hidden {
+  display: none;
+}
+
+.close-menu {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  color: #6b7280;
+  width: 44px;
+  height: 44px;
+}
+
+.mobile-lang {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.mobile-lang button {
+  text-align: left;
+  padding: 0.75rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+  min-height: 44px;
+  font-size: 1.1rem;
+}
+
+.mobile-lang button:hover {
+  background: #f3f4f6;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobile-nav a {
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.3s;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-nav a:hover {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+.mobile-cta {
+  background: #2563eb;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: auto;
+  min-height: 44px;
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+  }
+
+  .projects h2,
+  .services h2 {
+    font-size: 2rem;
+  }
+}
